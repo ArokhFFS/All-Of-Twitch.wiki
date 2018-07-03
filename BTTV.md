@@ -1,8 +1,6 @@
 Download for Chrome or other browsers: https://nightdev.com/betterttv/ <br/>
 After installation refresh your twitch page. <br/>
 
-Features: <br/>
--Emotes
 
 
 Go to any twitch channel and below your chat you see the little gear. Press it. <br/>
