@@ -3,6 +3,6 @@ Welcome to the All-Of-Twitch wiki!
 Here I'm going to show you how to get all out of twitch!
 
 By using <br/>
-BTTV <br/>
+[BTTV](https://github.com/ArokhFFS/All-Of-Twitch/wiki/BTTV)<br/>
 FFZ <br/>
 FFZ Add on pack
