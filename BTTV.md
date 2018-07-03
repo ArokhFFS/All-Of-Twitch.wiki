@@ -2,11 +2,11 @@ Download for Chrome or other browsers:
 https://nightdev.com/betterttv/
 
 
-Features:
+Features: <br/>
 -Emotes
 
 
-Go to any twitch channel and below your chat you see the little gear. Press it.
+Go to any twitch channel and below your chat you see the little gear. Press it. <br/>
 Scroll down until you see BETTERTTV
 
 ![](https://i.imgur.com/aIrz53r.png)
@@ -17,8 +17,8 @@ Select "Set Highlight Keywords"
 
 There you can set up keywords that will turn red in your twitch chat
 
-Next:
-As you can see in the first image there is also option called:
+Next: <br/>
+As you can see in the first image there is also option called: <br/>
 BetterTTV Settings. Press that.
 
 These are the settings I recommend using with BTTV.
