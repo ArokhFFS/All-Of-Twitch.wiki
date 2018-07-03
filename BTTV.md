@@ -6,3 +6,9 @@ Features:
 
 ![](https://i.imgur.com/aIrz53r.png)
 
+Select "Set Highlight Keywords" 
+
+There you can set up keywords that will turn red in your twitch chat
+![](https://i.imgur.com/60PSkc8.png)
+
+
