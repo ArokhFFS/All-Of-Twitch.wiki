@@ -6,6 +6,8 @@ Features:
 -Emotes
 
 
+Go to any twitch channel and below your chat you see the little gear. Press it.
+Scroll down until you see BETTERTTV
 
 ![](https://i.imgur.com/aIrz53r.png)
 
