@@ -9,7 +9,8 @@ Press it. <br/>
 Go to Metadata and make the settings look like this: 
 ![](https://i.imgur.com/1ndkbTH.png)
 <br/> <br/>
-This makes you be able to see statistics below of the stream.
+This makes you be able to see statistics below of the stream. <br/>
+You can see the stream uptime and delay.
 ![](https://i.imgur.com/QrW94lf.png)
 
 
