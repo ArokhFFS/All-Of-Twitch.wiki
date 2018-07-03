@@ -1,6 +1,5 @@
-Download for Chrome or other browsers:
-https://nightdev.com/betterttv/
-
+Download for Chrome or other browsers: https://nightdev.com/betterttv/ <br/>
+After installation refresh your twitch page. <br/>
 
 Features: <br/>
 -Emotes
