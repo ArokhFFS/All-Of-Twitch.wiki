@@ -8,5 +8,8 @@ Press it. <br/>
 <br/> <br/>
 Go to Metadata and make the settings look like this: 
 ![](https://i.imgur.com/1ndkbTH.png)
+<br/>
+This makes you be able to see statistics below of the stream.
+![](https://i.imgur.com/QrW94lf.png)
 
 
