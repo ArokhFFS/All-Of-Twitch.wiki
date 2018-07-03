@@ -15,7 +15,7 @@ Select "Set Highlight Keywords"
 
 ![](https://i.imgur.com/60PSkc8.png)
 
-There you can set up keywords that will turn red in your twitch chat
+There you can set up keywords that will turn red in your twitch chat <br/> <br/>
 
 Next: <br/>
 As you can see in the first image there is also option called: <br/>
