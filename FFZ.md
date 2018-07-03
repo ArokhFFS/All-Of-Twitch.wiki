@@ -12,5 +12,9 @@ Go to Metadata and make the settings look like this:
 This makes you be able to see statistics below of the stream. <br/>
 You can see the stream uptime and delay.
 ![](https://i.imgur.com/QrW94lf.png)
+<br/> <br/>
+Next: Some recommended settings. <br/>
+![](https://i.imgur.com/4WvjYMx.png)
+![](https://i.imgur.com/vJ8G6iO.png)
 
 
