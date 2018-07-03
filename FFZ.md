@@ -6,7 +6,7 @@ Press it. <br/>
 ![](https://i.imgur.com/o5zzEsT.png)
 
 <br/>
-Go to Metadata and make the settings look like this: <br/>
+Go to Metadata and make the settings look like this: 
 ![](https://i.imgur.com/1ndkbTH.png)
 
 
