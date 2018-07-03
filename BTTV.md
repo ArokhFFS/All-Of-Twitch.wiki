@@ -27,7 +27,7 @@ These are the settings I recommend using with BTTV.
 ![](https://i.imgur.com/43mjrxw.png)
 
 There we go. Your bttv is now set up.
-Now by pressing the little emote button BELOW chat shows you the channel's enabled BTTV emotes.
-![](https://i.imgur.com/JIaKW3T.png)
 
+![](https://i.imgur.com/JIaKW3T.png)
+Now by pressing the little emote button BELOW chat shows you the channel's enabled BTTV emotes.
 
