@@ -1,4 +1,5 @@
-Download for any browser: https://www.frankerfacez.com/ <br/> <br/>
+Download for any browser: https://www.frankerfacez.com/ <br/> 
+FFZ LETS YOU SEE FFZ BASED EMOTES AND OTHER COOL FEATURES! <br/> <br/>
 
 After installation refresh twitch. <br/>
 Now you can see a little FFZ icon on top right of your twitch. <br/>
