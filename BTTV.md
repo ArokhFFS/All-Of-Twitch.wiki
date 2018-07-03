@@ -10,8 +10,9 @@ Go to any twitch channel and below your chat you see the little gear. Press it. 
 Scroll down until you see BETTERTTV <br/>
 
 ![](https://i.imgur.com/aIrz53r.png)
-<br/> <br/>
+
 Select "Set Highlight Keywords" 
+<br/> <br/>
 
 ![](https://i.imgur.com/60PSkc8.png)
 
