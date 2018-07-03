@@ -22,7 +22,7 @@ Next: <br/>
 As you can see in the first image there is also option called: <br/>
 BetterTTV Settings. Press that.
 
-These are the settings I recommend using with BTTV: <br/>
+These are the settings I recommend using with BTTV: <br/> <br/>
 ![](https://i.imgur.com/gTtDmYZ.png) <br/>
 ![](https://i.imgur.com/te0fx8d.png) <br/>
 ![](https://i.imgur.com/43mjrxw.png) <br/>
