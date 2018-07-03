@@ -17,5 +17,9 @@ Next: <br/>
 Some recommended settings. <br/>
 ![](https://i.imgur.com/4WvjYMx.png)
 ![](https://i.imgur.com/vJ8G6iO.png)
+![](https://i.imgur.com/bmJh6Mg.png)
+<br/> <br/>
+Gongrats, you FFZ has been set up.
+
 
 
