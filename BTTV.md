@@ -17,6 +17,15 @@ Select "Set Highlight Keywords"
 
 There you can set up keywords that will turn red in your twitch chat
 
+-Next:
+As you can see in the first image there is also option called:
+-BetterTTV Settings. Press that.
+
+These are the settings I recommend using with BTTV.
+![](https://i.imgur.com/gTtDmYZ.png)
+![](https://i.imgur.com/te0fx8d.png)
+![](https://i.imgur.com/43mjrxw.png)
+
 
 
 
